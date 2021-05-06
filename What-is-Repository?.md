@@ -6,5 +6,5 @@ GitHub makes it easy to add one at the same time you create your new repository.
   
 Ko  
 Repository: 저장소, 리포지토리  
-*Local repository 로컬 저장소 (내 PC, .git폴더가 있는 곳)  
-*Remote repository 원격 저장소  
+*Local repository: 로컬 저장소 (내 PC, .git폴더가 있는 곳)  
+*Remote repository: 원격 저장소  
