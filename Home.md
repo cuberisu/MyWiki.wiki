@@ -1,1 +1,1 @@
-Welcome to the Intro wiki!
+Welcome to the wiki!
