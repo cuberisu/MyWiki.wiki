@@ -6,7 +6,6 @@ GitHub repository에 접근하려면 해당 repository를 읽고 쓸 수 있는 
 2FA란 OTP, SMS인증과 같이 추가 인증을 요구하는 방법을 뜻한다.  
 
 ### Personal Access Token 생성하기
-Sign In >> 우측 상단 프로필 >> Settings >> Developer settings >> Personal access tokens >> Generate new token >>  
-Confirm password >> Token 생성을 위한 창이 생성됨.  
+Sign In >> 우측 상단 프로필 >> Settings >> Developer settings >> Personal access tokens >> Generate new token >> Confirm password >> Token 생성을 위한 창이 생성됨.  
 *Note: 간단한 설명  
 *Select scopes: 부여한 권한 설정  
