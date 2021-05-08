@@ -1,0 +1,10 @@
+### GitHub(remote repository)로 업로드하기
+
+    원격 저장소 주소 등록 : git remote add 원격저장소이름 깃허브저장소주소
+    원격 저장소에 로컬 저장소 업로드 : git push 원격저장소이름 master(branch)
+
+'git remote add origin' 명령어 다음에 복사한 URL를 붙여줍니다.  
+Bash에서 붙여넣기는 [Shift + Insert] 입니다.  
+이건 원격 저장지 주소를 대표하는 이름이기 때문에 뭘로 지정해도 상관없습니다. 
+
+등록된 원격 저장소들을 확인하는 명령어: git remote -v
