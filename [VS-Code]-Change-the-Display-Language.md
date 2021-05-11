@@ -1,5 +1,5 @@
 1. Select **Extentions**(확장) menu (`Ctrl+Shift+X`)
-2. Search **[Korean Language Pack for Visual Studio Code]** and install.
+2. Search for **[Korean Language Pack for Visual Studio Code]** and install.
 3. In order to use VS Code in Korean, VS Code needs to restart.
 
 If not automatically applied,
