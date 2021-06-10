@@ -10,4 +10,4 @@ hint: See the 'Note about fast-forwards' in '`git push --help`' for details.
 
 본격적으로 push하기 전에 GitHub에 있는 내용을 local repository에 반영해야 한다.  
 처음에 한번 해주어야 이후 정상적으로 local repository의 파일을 GitHub에 업로드할 수 있다.  
-`git pull origin master --allow-unrelated-histories`  
+`git pull origin main --allow-unrelated-histories`  
